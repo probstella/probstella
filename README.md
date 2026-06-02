@@ -1,6 +1,6 @@
 # Isabella Probst
 
-Estudante de Análise e Desenvolvimento de Sistemas, com foco em desenvolvimento de software, desenvolvimento Full Stack, automação de processos e monitoramento de aplicações.
+Estudante de Análise e Desenvolvimento de Sistemas, com foco em desenvolvimento de software e desenvolvimento Full Stack.
 
 Atualmente desenvolvendo projetos e aprofundando conhecimentos em tecnologias voltadas para aplicações web, integração de sistemas, bancos de dados, observabilidade e boas práticas de desenvolvimento.
 
