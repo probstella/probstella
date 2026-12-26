@@ -1,29 +1,32 @@
-# Isabella Probst
+# Olá, eu sou a Isabella Probst 👋
 
-Estudante de Análise e Desenvolvimento de Sistemas (em fase de conclusão), iniciando também a graduação em Ciência da Computação. Foco em desenvolvimento de software e desenvolvimento Full Stack.
+Desenvolvedora **full stack em formação**, buscando uma oportunidade de **estágio ou vaga júnior**, preferencialmente **remota**.
 
-Atualmente desenvolvendo projetos e aprofundando conhecimentos em tecnologias voltadas para aplicações web, integração de sistemas, bancos de dados e boas práticas de desenvolvimento.
-
-🎯 Buscando oportunidades de **estágio ou vaga júnior** em desenvolvimento de software
+Estudo **Análise e Desenvolvimento de Sistemas (ADS)** e **Ciência da Computação (CC)** na **Descomplica** — ADS em fase de conclusão e CC em início. Venho construindo projetos de estudo e portfólio para praticar desenvolvimento web, APIs, bancos de dados e boas práticas.
 
 📍 São Paulo - SP, Brasil
 
-## Linguagens de Programação
+## 🛠️ Tecnologias
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-## Desenvolvimento Web e Full Stack
+Também pratico **APIs REST** e **testes automatizados** nos meus projetos.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+## 🚀 Projetos
 
-## Banco de Dados e Integração
+- 🛒 **[Mini Loja Pix](https://github.com/probstella/mini-loja-pix)** — mini loja com checkout Pix, feita com Java, Spring Boot e PostgreSQL.
+- 📋 **[Kanban](https://github.com/probstella/kanban-java)** — quadro Kanban para organizar tarefas, em Java.
+- 💰 **[Finance API](https://github.com/probstella/finance-api-fastapi)** — API de finanças pessoais com Python e FastAPI.
 
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white) ![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge)
+## 📫 Contato
 
-## Versionamento e Ferramentas
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-## Contato
-
-💼 LinkedIn: [linkedin.com/in/ellaprobst](https://www.linkedin.com/in/ellaprobst/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ellaprobst)
